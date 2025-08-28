@@ -8,4 +8,6 @@ lazy val root = (project in file("."))
     libraryDependencies ++= Seq(
       "org.scalameta" %% "munit" % "0.7.29" % Test
     ),
+    javacOptions ++= Seq("-source", "11", "-target", "11"),
+    scalacOptions ++= Seq("-release", "11")
   )
