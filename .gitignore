@@ -64,3 +64,4 @@ build/
 *.classpath
 *.settings/
 *.factorypath
+.scala-build/
