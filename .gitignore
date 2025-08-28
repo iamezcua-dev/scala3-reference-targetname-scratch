@@ -65,3 +65,6 @@ build/
 *.settings/
 *.factorypath
 .scala-build/
+project/project/
+project/target/
+project/metals.sbt
